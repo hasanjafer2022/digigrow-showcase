@@ -25,11 +25,8 @@
       <defs>
         <radialGradient id="bg1" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#ffe9e1"/><stop offset=".5" stop-color="#f4c3b4"/><stop offset="1" stop-color="#d98f7c"/></radialGradient>
         <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".008" numOctaves="2" seed="3"><animate attributeName="baseFrequency" values=".008;.012;.008" dur="14s" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="70"/></filter>
-        <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .08 0"/></filter>
       </defs>
       <g filter="url(#soft)"><circle cx="300" cy="300" r="210" fill="url(#bg1)"/></g>
-      <clipPath id="blobclip"><circle cx="300" cy="300" r="240"/></clipPath>
-      <rect width="600" height="600" filter="url(#grain)" clip-path="url(#blobclip)" opacity=".5"/>
     </svg>
     <div class="hero-copy">
       <p class="eyebrow" data-reveal>Dermatology · Aesthetics · Lucknow</p>

@@ -123,4 +123,4 @@ legend { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; colo
 .foot p:last-child { max-width: 560px; }
 
 .head-btn { white-space: nowrap; }
-@media (max-width: 520px) { .head-btn span { display: none; } }
+@media (max-width: 520px) { .head-btn .long { display: none; } }

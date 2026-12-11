@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Concept websites | DigiGrow Solutions</title>
+<meta name="description" content="Animated concept websites by DigiGrow Solutions for restaurants, dental clinics, real estate and skin clinics, each with online booking built in." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="shared/base.css" />
+<style>
+  :root { --bg: #0b0b0d; --ink: #f2f0ec; --mute: #8f8c87; --violet: #7c5cff; --line: rgba(242,240,236,.1); }
+  body { background: var(--bg); color: var(--ink); font: 400 16px/1.6 "Schibsted Grotesk", system-ui, sans-serif; }
+  .wrap { padding: 0 clamp(20px, 5vw, 80px); }
+  .top { display: flex; justify-content: space-between; align-items: center; padding: 24px 0; }
+  .brand { font-weight: 600; letter-spacing: -.01em; text-decoration: none; }
+  .brand span { color: var(--violet); }
+  .top a.cta { font-size: 14px; text-decoration: none; padding: 10px 18px; border-radius: 999px; background: var(--ink); color: var(--bg); font-weight: 600; }
+  header.intro { padding: clamp(60px, 10vw, 140px) 0 clamp(50px, 7vw, 90px); max-width: 980px; }
+  .eyebrow { font: 500 12px/1 "Schibsted Grotesk"; letter-spacing: .2em; text-transform: uppercase; color: var(--violet); margin: 0 0 22px; }
+  h1 { font: 500 clamp(42px, 6.4vw, 96px)/.98 "Schibsted Grotesk", sans-serif; letter-spacing: -.045em; margin: 0; }
+  h1 em { color: var(--violet); }
+  .intro p:last-child { color: var(--mute); font-size: 18px; max-width: 560px; margin-top: 26px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-bottom: 100px; }
+  .card { position: relative; display: block; text-decoration: none; border-radius: 26px; overflow: hidden; border: 1px solid var(--line); background: #121215; transition: transform .7s cubic-bezier(.16,1,.3,1), border-color .4s; }
+  .card:hover { transform: translateY(-6px); border-color: rgba(124,92,255,.5); }
+  .frame { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--c, #222); }
+  .frame iframe { position: absolute; top: 0; left: 0; width: 1440px; height: 900px; border: 0; transform-origin: 0 0; pointer-events: none; }
+  .meta { display: flex; justify-content: space-between; align-items: end; gap: 20px; padding: 22px 24px 24px; }
+  .meta h2 { font: 500 26px/1.1 "Schibsted Grotesk", sans-serif; letter-spacing: -.03em; margin: 0 0 6px; }
+  .meta p { margin: 0; color: var(--mute); font-size: 14px; }
+  .meta ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; justify-content: flex-end; }
+  .meta li { font-size: 12px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line); color: #c9c6c0; white-space: nowrap; }
+  .open { position: absolute; top: 16px; right: 16px; padding: 8px 14px; border-radius: 999px; background: rgba(11,11,13,.75); backdrop-filter: blur(8px); font-size: 13px; font-weight: 500; opacity: 0; transform: translateY(-6px); transition: all .4s; }
+  .card:hover .open { opacity: 1; transform: none; }
+  .foot { border-top: 1px solid var(--line); padding: 40px 0 110px; color: var(--mute); font-size: 14px; max-width: 640px; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } .meta { flex-direction: column; align-items: start; } .meta ul { justify-content: flex-start; } }
+</style>
+</head>
+<body data-no-badge>
+<div class="wrap">
+  <div class="top"><a class="brand" href="https://digigrowsolutions.in">DigiGrow<span>.</span> Solutions</a><a class="cta" href="https://digigrowsolutions.in/contact">Start a project</a></div>
+  <header class="intro">
+    <p class="eyebrow" data-reveal>Concept websites</p>
+    <h1 data-split>Four websites, <em>four industries,</em> one standard.</h1>
+    <p data-reveal style="--d:.4s">Each concept below is a fictional business that we designed and built from scratch to show what we make: animated, fast on any phone, with online booking or ordering built in. Open one and try it.</p>
+  </header>
+  <main class="grid">
+    <a class="card" href="zafraan/" data-reveal style="--c:#0f0906"><div class="frame"><iframe src="zafraan/" loading="lazy" tabindex="-1" title="Zafraan preview" aria-hidden="true"></iframe><span class="open">Open site ↗</span></div>
+      <div class="meta"><div><h2>Zafraan</h2><p>Restaurant · Awadhi kitchen</p></div><ul><li>Animated menu</li><li>Table booking</li><li>WhatsApp ordering</li></ul></div></a>
+    <a class="card" href="brightline/" data-reveal style="--c:#f6f9fb;--d:.08s"><div class="frame"><iframe src="brightline/" loading="lazy" tabindex="-1" title="Brightline preview" aria-hidden="true"></iframe><span class="open">Open site ↗</span></div>
+      <div class="meta"><div><h2>Brightline Dental</h2><p>Dental clinic</p></div><ul><li>4-step booking</li><li>Dentist profiles</li><li>Clear prices</li></ul></div></a>
+    <a class="card" href="riverstone/" data-reveal style="--c:#0d0c0a"><div class="frame"><iframe src="riverstone/" loading="lazy" tabindex="-1" title="Riverstone preview" aria-hidden="true"></iframe><span class="open">Open site ↗</span></div>
+      <div class="meta"><div><h2>Riverstone Residences</h2><p>Real estate · Builder</p></div><ul><li>Floor plans</li><li>EMI calculator</li><li>Site visit booking</li></ul></div></a>
+    <a class="card" href="velour/" data-reveal style="--c:#fbf5f1;--d:.08s"><div class="frame"><iframe src="velour/" loading="lazy" tabindex="-1" title="Velour preview" aria-hidden="true"></iframe><span class="open">Open site ↗</span></div>
+      <div class="meta"><div><h2>Velour Skin Clinic</h2><p>Dermatology clinic</p></div><ul><li>Treatment finder</li><li>Before/after slider</li><li>Consultation booking</li></ul></div></a>
+  </main>
+  <p class="foot">All four businesses are fictional, with invented names, prices and details. The designs and code are original work by DigiGrow Solutions, Lucknow.</p>
+</div>
+<script src="shared/lenis.min.js"></script>
+<script src="shared/motion.js"></script>
+<script>
+  // Scale each 1440×900 live preview to fit its card.
+  const fit = () => document.querySelectorAll(".frame").forEach((f) => { const i = f.querySelector("iframe"); i.style.transform = `scale(${f.clientWidth / 1440})`; });
+  fit(); addEventListener("resize", fit);
+</script>
+</body>
+</html>

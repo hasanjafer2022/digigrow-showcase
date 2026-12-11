@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Brightline Dental Studio, Gomti Nagar</title>
+<meta name="description" content="A concept dental clinic website by DigiGrow Solutions with a four-step online appointment booking flow. Brightline Dental Studio is a fictional clinic." />
+<meta name="robots" content="noindex" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared/base.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="head" data-header>
+  <a class="logo" href="#top"><span class="dot"></span>Brightline<small>Dental Studio</small></a>
+  <nav class="nav" aria-label="Main"><a href="#care">Treatments</a><a href="#team">Dentists</a><a href="#prices">Prices</a></nav>
+  <a class="btn btn-sm" href="#book" data-magnetic>Book a visit</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="mesh" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="hero-copy">
+      <p class="pill" data-reveal><span></span>Open today until 8 pm · Gomti Nagar</p>
+      <h1 data-split>Dentistry that feels <em>calm.</em></h1>
+      <p class="lede" data-reveal style="--d:.45s">Painless cleanings, invisible aligners and implants by specialists who explain every step before they start. Book in under a minute.</p>
+      <div class="cta" data-reveal style="--d:.6s">
+        <a class="btn" href="#book" data-magnetic>Book an appointment</a>
+        <a class="link" href="#prices">See prices →</a>
+      </div>
+      <ul class="trust" data-reveal style="--d:.75s">
+        <li><strong data-count="12">0</strong><span>years in practice</span></li>
+        <li><strong data-count="9800">0</strong><span>patients seen</span></li>
+        <li><strong data-count="4.9">0</strong><span>Google rating</span></li>
+      </ul>
+    </div>
+    <div class="tooth-stage" aria-hidden="true">
+      <div class="ring r1"></div><div class="ring r2"></div>
+      <svg class="tooth" viewBox="0 0 200 240">
+        <defs>
+          <linearGradient id="enamel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#eef6fb"/><stop offset="1" stop-color="#b9d7ea"/></linearGradient>
+          <radialGradient id="shine" cx="35%" cy="25%" r="40%"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+        </defs>
+        <path d="M100 18c-18-10-52-12-68 8-18 22-10 58-2 86 6 22 4 46 10 72 5 24 12 40 22 40 14 0 12-40 22-62 4-9 12-9 16 0 10 22 8 62 22 62 10 0 17-16 22-40 6-26 4-50 10-72 8-28 16-64-2-86-16-20-50-18-68-8-6 3-12 3-16 0Z" fill="url(#enamel)" stroke="#a7cbe2" stroke-width="1.5"/>
+        <ellipse cx="72" cy="62" rx="34" ry="40" fill="url(#shine)"/>
+      </svg>
+      <div class="float f1"><i></i>Painless numbing</div>
+      <div class="float f2"><i></i>Same-day crowns</div>
+      <div class="float f3"><i></i>EMI from ₹1,999/mo</div>
+    </div>
+  </section>
+
+  <section class="care" id="care">
+    <div class="sec-head"><p class="eyebrow" data-reveal>Treatments</p><h2 data-split>Everything your smile needs, <em>under one roof.</em></h2></div>
+    <div class="grid">
+      <article class="card" data-reveal><span class="ic">01</span><h3>Cleaning and check-up</h3><p>Ultrasonic scaling, polish and a full exam with digital X-rays.</p><a href="#book" data-pick="Cleaning and check-up">Book →</a></article>
+      <article class="card" data-reveal style="--d:.06s"><span class="ic">02</span><h3>Invisible aligners</h3><p>Clear trays planned on a 3D scan. See your result before you start.</p><a href="#book" data-pick="Invisible aligners consult">Book →</a></article>
+      <article class="card" data-reveal style="--d:.12s"><span class="ic">03</span><h3>Implants</h3><p>Titanium implants placed with guided surgery for a precise, quick recovery.</p><a href="#book" data-pick="Implant consult">Book →</a></article>
+      <article class="card" data-reveal style="--d:.18s"><span class="ic">04</span><h3>Root canal</h3><p>Single-sitting rotary RCT under magnification. No dread, no second visit.</p><a href="#book" data-pick="Root canal">Book →</a></article>
+      <article class="card" data-reveal style="--d:.24s"><span class="ic">05</span><h3>Whitening</h3><p>In-chair whitening, up to eight shades lighter in an hour.</p><a href="#book" data-pick="Whitening">Book →</a></article>
+      <article class="card" data-reveal style="--d:.3s"><span class="ic">06</span><h3>Kids' dentistry</h3><p>Gentle first visits, sealants and fluoride in a room built for children.</p><a href="#book" data-pick="Kids' check-up">Book →</a></article>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="book-copy">
+      <p class="eyebrow" data-reveal>Book online</p>
+      <h2 data-split>Four taps to <em>your chair.</em></h2>
+      <p data-reveal>Choose a treatment, a dentist and a time. You get a WhatsApp confirmation and a reminder the evening before.</p>
+    </div>
+    <div class="wizard" data-reveal data-lenis-prevent>
+      <div class="progress"><i></i></div>
+      <ol class="steps-label"><li class="on">Treatment</li><li>Dentist</li><li>Time</li><li>Details</li></ol>
+      <div class="panes">
+        <div class="pane on" data-step="0"><div class="opts" data-key="treatment"></div></div>
+        <div class="pane" data-step="1"><div class="opts docs" data-key="doctor"></div></div>
+        <div class="pane" data-step="2"><div class="days"></div><div class="slots"></div></div>
+        <div class="pane" data-step="3">
+          <label class="field"><span>Full name</span><input name="name" autocomplete="name" /></label>
+          <label class="field"><span>Mobile number</span><input name="phone" inputmode="tel" autocomplete="tel" /></label>
+          <div class="summary"></div>
+        </div>
+        <div class="pane done" data-step="4">
+          <svg viewBox="0 0 52 52" class="tick" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none"/><path d="M15 27l7 7 15-16" fill="none"/></svg>
+          <h3>You're booked.</h3><p class="done-text"></p><p class="note">Demo booking: nothing was sent.</p>
+          <button class="btn btn-sm" type="button" data-restart>Book another</button>
+        </div>
+      </div>
+      <div class="nav-row"><button class="btn-ghost" type="button" data-back disabled>Back</button><button class="btn" type="button" data-next disabled>Continue</button></div>
+    </div>
+  </section>
+
+  <section class="team" id="team">
+    <div class="sec-head"><p class="eyebrow" data-reveal>Dentists</p><h2 data-split>Specialists, <em>not generalists.</em></h2></div>
+    <div class="docs-row">
+      <figure data-reveal><div class="av a1">AS</div><figcaption><strong>Dr. Ananya Sinha</strong><span>Orthodontist · aligners and braces</span></figcaption></figure>
+      <figure data-reveal style="--d:.08s"><div class="av a2">RK</div><figcaption><strong>Dr. Rohan Kapoor</strong><span>Implantologist · implants and crowns</span></figcaption></figure>
+      <figure data-reveal style="--d:.16s"><div class="av a3">MF</div><figcaption><strong>Dr. Mehreen Farooqui</strong><span>Endodontist · root canals</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="prices" id="prices">
+    <div class="sec-head"><p class="eyebrow" data-reveal>Prices</p><h2 data-split>Clear prices, <em>before you sit down.</em></h2></div>
+    <div class="price-list" data-reveal>
+      <div><span>Consultation and X-ray</span><b>₹ 500</b></div>
+      <div><span>Cleaning and polish</span><b>₹ 1,200</b></div>
+      <div><span>Root canal, single sitting</span><b>from ₹ 4,500</b></div>
+      <div><span>Whitening, in-chair</span><b>₹ 8,000</b></div>
+      <div><span>Invisible aligners</span><b>from ₹ 65,000</b></div>
+      <div><span>Implant with crown</span><b>from ₹ 28,000</b></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot-mark">Brightline<em>.</em></p>
+  <p>Brightline Dental Studio, its dentists and prices are fictional. This site is a concept by <a href="https://digigrowsolutions.in">DigiGrow Solutions</a> to show clinic websites with online appointment booking.</p>
+</footer>
+
+<script src="../shared/lenis.min.js"></script>
+<script src="../shared/motion.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
